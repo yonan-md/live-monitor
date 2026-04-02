@@ -1,4 +1,5 @@
 # BTC Live Monitor & Telegram Alert Bot
+- Real-time BTC monitoring bot with Telegram alerts, big-move detection, and hourly volatility tracking     using Python & Binance API.
 
 ## Overview
 
