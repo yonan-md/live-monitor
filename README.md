@@ -45,7 +45,7 @@ btc_monitor/
 Python 3 installed
 Telegram account, bot token, and chat ID
 # Clone & Install:
-git clone https://github.com/yourusername/btc_monitor.git
+git clone https://github.com/yonan-md/btc_monitor.git
 cd btc_monitor
 pip install -r requirements.txt
 # Configure Bot:
